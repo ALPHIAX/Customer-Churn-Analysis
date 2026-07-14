@@ -1,0 +1,92 @@
+Q1. How many customer records are available?
+
+SELECT COUNT(*) AS Total_Customers
+FROM churn_bigml_80;
+
+## Business Question
+
+How many customers are available for analysis?
+
+### Why?
+
+Understanding the dataset size helps determine whether the analysis is statistically meaningful.
+
+### SQL
+
+```sql
+SELECT COUNT(*) AS Total_Customers
+FROM churn_bigml_80;
+```
+
+### Insight
+
+The dataset contains ____ customer records.
+
+Q2. How many customers churned?
+## Business Question 2 388 CUSTOMERS
+
+### Question
+
+How many customers have churned?
+
+### Why?
+
+Knowing the number of churned customers helps measure customer loss and serves as the foundation for calculating the churn rate.
+
+### SQL
+
+```sql
+SELECT COUNT(*) AS Churned_Customers
+FROM churn_bigml_80
+WHERE Churn = 'True';
+```
+
+### Output
+
+(Write the number returned by the query.)
+
+### Business Insight
+
+The company has lost **X** customers. This indicates the current level of customer attrition and helps prioritize retention strategies.
+
+
+
+Q3. Which states have the highest churn?
+
+⸻
+
+Business Question 5
+
+Does International Plan increase churn?
+
+⸻
+
+Business Question 6
+
+Does Voice Mail Plan affect churn?
+
+⸻
+
+Business Question 7
+
+Do customers who call customer support more often churn more?
+
+⸻
+
+Business Question 8
+
+Do customers with longer account length stay longer?
+
+⸻
+
+Business Question 9
+
+Which customer segment is at highest risk?
+
+⸻
+
+Business Question 10
+
+What recommendations can reduce churn?
+
+⸻
